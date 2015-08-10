@@ -8,6 +8,6 @@ The RBAC would also provide user sign in/out functionality.
 
 The models to use for RBAC are shown below:
 
+[![Role-Base Access Control Models](images/role_based_access_control_models.png)](images/role_based_access_control_models.png)
 
-
-
+The main entities here are the **User**, **Role** and **Permission**. The **UserRole** and **RolePermission** models represent a many to many relationship between the respective models.
